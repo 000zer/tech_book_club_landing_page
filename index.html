@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- ===================================
+       META TAGS AND CONFIGURATION
+       =================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Tech book club</title>
+
+  <!-- ===================================
+       STYLES
+       =================================== -->
+  <link rel="stylesheet" href="./styles/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+</head>
+
+<body>
+
+  <!-- ===================================
+       MAIN CONTAINER
+       =================================== -->
+  <div class="container">
+
+    <!-- ===================================
+         HEADER SECTION
+         =================================== -->
+    <header class="header">
+
+      <!-- Logo -->
+      <nav class="logo">
+        <img src="./assets/images/logo.svg" alt="Tech Book Club Logo">
+      </nav>
+
+      <!-- Hero content -->
+      <div class="intro-content">
+
+        <!-- Introduction section -->
+        <div class="intro-section">
+          <h1 class="intro-title">Join the ultimate tech book club</h1>
+          <p class="intro-text">
+            Turn your reading time into learning time with fellow tech enthusiasts.
+            Get curated recommendations, join vibrant discussions, and level up your
+            skills one chapter at a time.
+          </p>
+          <a href="#membership-options" class="btn btn-header">Review membership options</a>
+
+          <!-- Members info with avatars -->
+          <div class="members-section">
+            <img class="members-avatar" src="./assets/images/image-avatars.webp" alt="Avatars of club members">
+            <div class="members-info">
+              <img src="./assets/images/icon-stars.svg" alt="5 star rating">
+              <p class="subtext">200+ developers joined already</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero image -->
+        <div class="intro-image">
+          <img src="./assets/images/image-hero-mobile.webp"
+            alt="Tech enthusiasts reading and discussing books together">
+        </div>
+
+      </div>
+    </header>
+
+    <!-- ===================================
+         MAIN CONTENT
+         =================================== -->
+    <main class="main-content">
+
+      <!-- ===================================
+           READ TOGETHER SECTION
+           =================================== -->
+      <div class="read-together-section">
+
+        <!-- Section image -->
+        <div class="read-together-image">
+          <img src="./assets/images/image-read-together-desktop.webp"
+            alt="Group of people engaged in collaborative reading">
+        </div>
+
+        <!-- Section content -->
+        <div class="read-together-content">
+          <h2 class="read-together-content-title">Read together, grow together</h2>
+          <ul class="read-together-features">
+            <li>Monthly curated tech reads selected by industry experts</li>
+            <li>Virtual and in-person meetups for deep-dive discussions</li>
+            <li>Early access to new tech book releases</li>
+            <li>Author Q&A sessions with tech thought leaders</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- ===================================
+           NOT YOUR AVERAGE BOOK CLUB SECTION
+           =================================== -->
+      <div class="not-average-section">
+
+        <!-- Section content -->
+        <div class="not-average-content">
+          <h2 class="not-average-title">Not your average book <span>club</span></h2>
+          <p class="not-average-text">
+            Connect with a community that speaks your language - from <span>Python</span> to <span>TypeScript</span> and
+            everything in between. Our discussions blend technical depth with practical applications.
+          </p>
+        </div>
+
+        <!-- Tech company logos -->
+        <img class="not-average-logo" src="./assets/images/logos-tech.svg" alt="Logos of major tech companies">
+
+        <!-- Section image -->
+        <div class="not-average-image">
+          <img src="./assets/images/image-not-average-desktop.webp" alt="Book club members in an engaging discussion">
+        </div>
+
+      </div>
+
+      <!-- ===================================
+           READING JOURNEY SECTION
+           =================================== -->
+      <div class="reading-journey-section">
+
+        <h2 class="reading-journey-section-title">Your tech reading journey</h2>
+
+        <!-- Steps container -->
+        <div class="steps-container">
+
+          <!-- Step 1 -->
+          <div class="steps">
+            <span>1</span>
+            <p>Choose your membership tier</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="steps">
+            <span>2</span>
+            <p>Get your monthly book selection</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="steps">
+            <span>3</span>
+            <p>Join our discussion forums</p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="steps">
+            <span>4</span>
+            <p>Attend exclusive meetups</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ===================================
+           MEMBERSHIP OPTIONS SECTION
+           =================================== -->
+      <div class="membership-options-section" id="membership-options">
+
+        <h2 class="membership-options-title">Membership options</h2>
+
+        <!-- Pricing plans container -->
+        <div class="plans-container">
+
+          <!-- Starter Plan -->
+          <div class="plan">
+            <div class="plan-info">
+              <h3 class="plan-title">Starter</h3>
+              <p class="plan-price"><span>$19</span>/month</p>
+              <ul class="plan-features">
+                <li>1 book/month</li>
+                <li>Online forums</li>
+              </ul>
+            </div>
+            <a href="#" class="btn btn-primary">Subscribe now</a>
+          </div>
+
+          <!-- Pro Plan (highlighted) -->
+          <div class="plan pro">
+            <div class="plan-info">
+              <h3 class="plan-title">Pro</h3>
+              <p class="plan-price"><span>$29</span>/month</p>
+              <ul class="plan-features">
+                <li>2 books/month</li>
+                <li>Virtual meetups</li>
+              </ul>
+            </div>
+            <a href="#" class="btn btn-primary">Subscribe now</a>
+          </div>
+
+          <!-- Enterprise Plan -->
+          <div class="plan">
+            <div class="plan-info">
+              <h3 class="plan-title">Enterprise</h3>
+              <p class="plan-price"><span>Custom</span></p>
+              <ul class="plan-features">
+                <li>Team access</li>
+                <li>Private sessions</li>
+              </ul>
+            </div>
+            <a href="#" class="btn btn-primary">Talk to us</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ===================================
+           TESTIMONIAL SECTION
+           =================================== -->
+      <div class="testimonial-section">
+
+        <!-- Star rating -->
+        <div class="stars testimonial-stars">
+          <img src="./assets/images/icon-stars.svg" alt="5 star rating">
+        </div>
+
+        <!-- Testimonial quote -->
+        <h2 class="testimonial-section-title">
+          "This book club transformed my technical reading from a solitary
+          activity into an enriching community experience. The discussions
+          are gold!"
+        </h2>
+
+        <!-- Author attribution -->
+        <span class="testimonial-author">Sarah Chen, Software Architect</span>
+
+      </div>
+
+    </main>
+
+    <!-- ===================================
+         FOOTER SECTION
+         =================================== -->
+    <footer class="footer">
+
+      <!-- Footer CTA content -->
+      <div class="footer-content">
+        <h2 class="footer-content-title">Ready to debug your reading list?</h2>
+        <a href="#membership-options" class="btn btn-footer">Review membership options</a>
+
+        <!-- Members info section -->
+        <div class="members-section footer-members-section">
+          <img class="members-avatar" src="./assets/images/image-avatars.webp" alt="Avatars of club members">
+          <div class="members-info">
+            <img class="stars" src="./assets/images/icon-stars.svg" alt="5 star rating">
+            <p class="subtext">200+ developers joined already</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer bottom section -->
+      <div class="footer-bottom">
+        <span>© 2024 - Tech Book Club</span>
+
+        <!-- Social media links -->
+        <div class="social-icons">
+          <a href="#" class="social-link" aria-label="Follow us on Bluesky" target="_blank" rel="noopener">
+            <img src="./assets/images/logo-bluesky.svg" alt="Bluesky logo">
+          </a>
+          <a href="#" class="social-link" aria-label="Connect on LinkedIn" target="_blank" rel="noopener">
+            <img src="./assets/images/logo-linkedin.svg" alt="LinkedIn logo">
+          </a>
+        </div>
+      </div>
+      
+      <!-- ===================================
+         ATTRIBUTION FOOTER
+         =================================== -->
+      <div class="attribution">
+        Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend
+          Mentor</a>.
+        Coded by <a href="#" target="_blank" rel="noopener">Kostek</a>.
+      </div>
+    </footer>
+  </div>
+
+
+</body>
+
+</html>
